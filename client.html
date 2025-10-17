@@ -1,0 +1,10 @@
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script>
+  const socket = io("http://localhost:3002"); 
+
+  socket.emit("joinRoom", "room1"); 
+
+  socket.on("newMessage", msg => {
+    console.log("Received:", msg);
+  });
+</script>
